@@ -1,1 +1,5 @@
 target/
+
+# Chaves do JWT (geradas por scripts/gerar-chaves-jwt.sh)
+keys/
+*.pem

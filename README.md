@@ -57,6 +57,8 @@ Também há CRUD de `/marcas`, `/modelos`, `/categorias`, `/fornecedores`, `/inf
 
 ## Como rodar
 
+> **Chaves do JWT:** antes de rodar pela primeira vez, gere o par de chaves de desenvolvimento com `./scripts/gerar-chaves-jwt.sh` (ficam em `keys/`, fora do git). Em produção, aponte `JWT_PRIVATE_KEY_LOCATION` e `JWT_PUBLIC_KEY_LOCATION` para as chaves do servidor.
+
 Pré-requisitos: JDK 21, Docker e um PostgreSQL.
 
 1. Suba o MinIO (console em `http://localhost:9001`):
